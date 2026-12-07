@@ -29,11 +29,12 @@
 | Resource-level permissions | ✓ | ✓ |
 | Scanner ingest (Semgrep, Trivy, etc.) | ✓ | ✓ |
 | Version comparison | ✓ | ✓ |
-| SSO / OIDC | | ✓ |
+| Risk scoring (CVSS, EPSS, asset criticality) | | ✓ |
+| SSO (GitHub, GitLab, OIDC) | | ✓ |
 | Audit log | | ✓ |
 | MCP Server | | ✓ |
-| SLA management (planned) | | ✓ |
-| Advanced reporting (planned) | | ✓ |
+| SLA management (planned; unavailable) | | — |
+| Advanced reporting (planned; unavailable) | | — |
 
 ## Quick start
 
@@ -112,7 +113,7 @@ https://docs.servasec.com/docs/appguard/getting-started/configuration for config
 **appguard** is dual-licensed:
 
 - **AGPLv3** - Free, open-source. All standard features included.
-- **Commercial License** - Required for pro features (audit log, MCP, SLA management, advanced reporting).
+- **Commercial License** - Required for shipped Pro features (risk scoring, SSO, audit log and MCP Server).
 
 See [`LICENSE`](./LICENSE) and [`COMMERCIAL_LICENSE.md`](./COMMERCIAL_LICENSE.md).
 

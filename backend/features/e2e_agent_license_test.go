@@ -57,7 +57,7 @@ func contains(xs []string, v string) bool {
 func agentProLicense(subject string) string {
 	quota := &Quota{Groups: 10, Applications: 25, Versions: 25, Users: 0}
 	claims := licenseClaims{
-		Features: []string{"audit_log", "risk_scoring", "advanced_reporting", "mcp_server", "sso"},
+		Features: []string{"audit_log", "risk_scoring", "mcp_server", "sso"},
 		Quota:    quota,
 		RegisteredClaims: jwt.RegisteredClaims{
 			Issuer:    "appguard",

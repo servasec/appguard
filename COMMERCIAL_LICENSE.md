@@ -6,15 +6,17 @@ If you need to use appguard without the copyleft requirements of the AGPLv3 (for
 
 ## Pro Features
 
-The following features are available only under a commercial license:
+The following shipped features are available only under a commercial license:
 
 - Audit Log
-- SSO / OIDC
+- Risk Scoring
+- SSO via GitHub, GitLab or OIDC
 - MCP Server
-- SLA Management (coming soon)
-- Advanced Reporting (coming soon)
 
 All other features are free and open-source under the AGPLv3.
+
+SAML, SLA management and advanced reporting are not currently available as
+commercial features. They are not included in the current Pro offer.
 
 ## What the Commercial License Grants
 
