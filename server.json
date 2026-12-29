@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.servasec/appguard",
+  "title": "AppGuard MCP Server",
+  "description": "Self-hosted AppGuard Pro MCP server to review findings, scans and applications from AI agents.",
+  "version": "3.0.0",
+  "websiteUrl": "https://docs.servasec.com/docs/appguard/2.4/advanced/mcp-server",
+  "repository": {
+    "url": "https://github.com/servasec/appguard",
+    "source": "github",
+    "id": "1272784704"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/servasec/appguard/main/frontend/public/assets/appguard-mark.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ]
+}
